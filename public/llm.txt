@@ -26,6 +26,7 @@ Danial Zaree is a dedicated Front-End Developer specializing in building modern,
 - [biNeti — Web Suite](https://bineti.ir): Iranian web tools suite and open-source platform built with Next.js, TypeScript, TailwindCSS, and React.
 - [Tweeter (Boblo)](https://boblo.ir): Social microblogging web application built with TypeScript, Next.js, Prisma, and TailwindCSS.
 - [PulsePlay Music Player](https://github.com/DanialZaree/pulsePlay): Cross-platform desktop audio streaming application built with TypeScript, React, Tauri, and Web Audio APIs.
+- [CardGozar](https://cardgozar.ir): Automated card-to-card payment gateway and instant bank SMS verification platform built with Next.js, React, and TailwindCSS.
 
 ## Contact & Profiles
 

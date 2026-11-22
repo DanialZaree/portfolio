@@ -3,6 +3,8 @@ import orbi from "/src/assets/images/orbi-desktop.webp";
 import orbiVideo from "/src/assets/images/orbi-video.mp4";
 import boblo from "/src/assets/images/boblo-desktop.webp";
 import pulseplay from "/src/assets/images/pulseplay-demo.webp";
+import cardgozar from "/src/assets/images/cardgozar-desktop.webp";
+import cardgozarVideo from "/src/assets/images/cardgozar-video.mp4";
 import Projects from "../ui/Projects";
 import Heading from "../ui/Heading";
 
@@ -65,6 +67,20 @@ export default function Works({ forwardedRef }) {
             type="Audio Streaming & Desktop App"
             year="2026"
             tools="TypeScript • React • Tauri • Audio API"
+          />
+        </div>
+
+        {/* Project 5: CardGozar (Full Width Video Showcase) */}
+        <div className="col-span-1 md:col-span-12 pt-0 md:pt-16">
+          <Projects
+            link="https://cardgozar.ir"
+            img={cardgozar}
+            video={cardgozarVideo}
+            alt="CardGozar automated payment gateway preview"
+            name="CardGozar"
+            type="FinTech • Automated Payment Gateway"
+            year="2026"
+            tools="Next.js • React • TailwindCSS"
           />
         </div>
       </div>

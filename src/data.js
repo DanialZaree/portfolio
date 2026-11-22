@@ -3,6 +3,7 @@ import orbi from '/src/assets/images/orbi-desktop.webp';
 import bineti from '/src/assets/images/bineti-desktop.avif';
 import boblo from '/src/assets/images/boblo-desktop.webp';
 import pulseplay from '/src/assets/images/pulseplay-demo.webp';
+import cardgozar from '/src/assets/images/cardgozar-desktop.webp';
 
 const projectsData = [
   {
@@ -31,6 +32,13 @@ const projectsData = [
     description: 'Media Streaming Application',
     imageSrc: pulseplay,
     link: 'https://github.com/DanialZaree/pulsePlay',
+    year: '2026'
+  },
+  {
+    title: 'CardGozar',
+    description: 'FinTech / Automated Payment Gateway',
+    imageSrc: cardgozar,
+    link: 'https://cardgozar.ir',
     year: '2026'
   }
 ];
