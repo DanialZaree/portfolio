@@ -38,7 +38,7 @@ export default function About() {
             src={profileImg}
             width="600"
             height="800"
-            alt="Portrait of Danial Zaree, Front-End Developer"
+            alt="Portrait of Danial Zaree, Full-Stack Developer"
           />
         </div>
         <div className="top-20 sm:sticky md:top-28 lg:top-32 md:w-1/2">
@@ -50,7 +50,7 @@ export default function About() {
               A brief intro, who am I?
             </h3>
             <p ref={body} className="translate-y-10 text-body-1 2xl:text-4xl opacity-0">
-              I am a front-end developer based in Hamedan, Iran, with four years of professional experience building web applications.
+              I am a full-stack developer based in Hamedan, Iran, with four years of professional experience building end-to-end web applications.
               <br></br>
               <br></br>
               I specialize in building robust, scalable, and user-friendly web applications. Driven by a commitment to clean code and effective problem-solving, I excel at translating complex ideas into elegant digital solutions.

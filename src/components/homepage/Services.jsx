@@ -3,24 +3,21 @@ import Heading from "../ui/Heading";
 
 export default function Services() {
   const expertiseItems = [
-    "Frontend Development",
+    "Full-Stack Development",
     "Web Applications",
-    "UI/UX Architecture",
-    "Responsive Design",
-    "State Management",
-    "Performance Optimization",
+    "Backend & APIs",
+    "UI Engineering",
   ];
 
   const toolBoxItems = [
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Next.js",
+    "JavaScript / TypeScript",
+    "React / Next.js",
+    "TanStack Query",
+    "Redux / Zustand",
+    "PostgreSQL / MongoDB",
+    "Prisma",
     "TailwindCSS",
-    "Zustand",
-    "HTML5 / CSS3",
     "GSAP",
-    "REST APIs & WebSockets",
   ];
 
   return (
@@ -29,7 +26,7 @@ export default function Services() {
       <div className="space-y-14">
         <ServiceUi
           title="my expertises."
-          description="I specialize in building robust, performant web applications and intuitive interfaces. With each project, my goal is to deliver clean code, solid engineering, and an elevated digital experience."
+          description="I build complete, scalable web applications—from clean interfaces to reliable backend APIs."
           items={expertiseItems}
         />
         <ServiceUi

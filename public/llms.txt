@@ -1,10 +1,10 @@
-# Danial Zaree — Front-End Developer
+# Danial Zaree — Full-Stack Developer
 
-> Front-End Developer based in Hamedan, Iran with 4 years of professional experience specializing in building robust, scalable, and user-friendly web applications through clean code and modern digital engineering.
+> Full-Stack Developer based in Hamedan, Iran with 4 years of professional experience specializing in building robust, scalable, and user-friendly web applications through clean code and modern digital engineering.
 
 ## Summary
 
-Danial Zaree is a dedicated Front-End Developer specializing in building modern, high-performance web applications and intuitive interfaces. Driven by a commitment to clean architecture, solid engineering, and effective problem-solving, he excels at translating complex concepts into elegant digital solutions.
+Danial Zaree is a dedicated Full-Stack Developer specializing in building modern, high-performance end-to-end web applications, backend APIs, and intuitive interfaces. Driven by a commitment to clean architecture, solid engineering, and effective problem-solving, he excels at translating complex concepts into elegant digital solutions.
 
 - Primary Website: https://thedanial.cv/
 - Alternate Portfolio: https://danial.is-a.dev/
@@ -16,9 +16,10 @@ Danial Zaree is a dedicated Front-End Developer specializing in building modern,
 ## Technical Skills
 
 - **Core & Languages**: JavaScript (ES6+), TypeScript, HTML5, CSS3
-- **Frameworks & UI**: React 18, Next.js, Tailwind CSS, Zustand
+- **Frameworks & UI**: React 18, Next.js, TanStack Query, Redux, Zustand, Tailwind CSS
+- **Backend & Databases**: PostgreSQL, MongoDB, Prisma
 - **Animations & Interaction**: GSAP (GreenSock), ScrollTrigger, Lenis Smooth Scroll
-- **Architecture & APIs**: REST APIs, WebSockets, State Management, UI/UX Architecture, Web Performance Optimization
+- **Architecture**: Database Architecture, State Management, Web Performance Optimization
 
 ## Featured Projects
 
