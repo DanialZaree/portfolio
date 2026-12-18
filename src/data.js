@@ -2,7 +2,7 @@
 import orbi from '/src/assets/images/orbi-desktop.webp';
 import bineti from '/src/assets/images/bineti-desktop.avif';
 import boblo from '/src/assets/images/boblo-desktop.webp';
-import pulseplay from '/src/assets/images/pulseplay-demo.webp';
+import dandown from '/src/assets/images/dandown-desktop.webp';
 import cardgozar from '/src/assets/images/cardgozar-desktop.webp';
 
 const projectsData = [
@@ -28,10 +28,10 @@ const projectsData = [
     year: '2026'
   },
   {
-    title: 'PulsePlay Player',
-    description: 'Media Streaming Application',
-    imageSrc: pulseplay,
-    link: 'https://github.com/DanialZaree/pulsePlay',
+    title: 'danDown',
+    description: 'Desktop Download Manager & Browser Extension',
+    imageSrc: dandown,
+    link: 'https://dandown.tech',
     year: '2026'
   },
   {

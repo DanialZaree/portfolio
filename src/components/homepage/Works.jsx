@@ -1,8 +1,7 @@
 import bineti from "/src/assets/images/bineti-desktop.avif";
 import orbi from "/src/assets/images/orbi-desktop.webp";
-import orbiVideo from "/src/assets/images/orbi-video.mp4";
 import boblo from "/src/assets/images/boblo-desktop.webp";
-import pulseplay from "/src/assets/images/pulseplay-demo.webp";
+import dandown from "/src/assets/images/dandown-desktop.webp";
 import cardgozar from "/src/assets/images/cardgozar-desktop.webp";
 import cardgozarVideo from "/src/assets/images/cardgozar-video.mp4";
 import Projects from "../ui/Projects";
@@ -17,12 +16,11 @@ export default function Works({ forwardedRef }) {
     >
       <Heading title="Projects" />
       <div className="mt-10 grid grid-cols-1 gap-16 gap-y-10 md:grid-cols-12">
-        {/* Project 1: ORBI AI (FIRST - Full Width Hero with demo video) */}
+        {/* Project 1: ORBI AI (FIRST - Full Width Hero Showcase) */}
         <div className="col-span-1 md:col-span-12">
           <Projects
             link="https://chat.orbiai.ir"
             img={orbi}
-            video={orbiVideo}
             alt="ORBI AI Conversational Assistant preview"
             name="ORBI AI Assistant"
             type="Conversational AI • Web Application"
@@ -57,21 +55,21 @@ export default function Works({ forwardedRef }) {
           />
         </div>
 
-        {/* Project 4: PulsePlay (Full Width Closing Showcase) */}
-        <div className="col-span-1 md:col-span-12 pt-0 md:pt-16">
+        {/* Project 4: danDown (Dual Column Left) */}
+        <div className="col-span-1 pt-0 md:col-span-5 md:pt-16">
           <Projects
-            link="https://github.com/DanialZaree/pulsePlay"
-            img={pulseplay}
-            alt="PulsePlay audio streaming desktop player"
-            name="PulsePlay Music Player"
-            type="Audio Streaming & Desktop App"
+            link="https://dandown.tech"
+            img={dandown}
+            alt="danDown cross-platform desktop download manager preview"
+            name="danDown"
+            type="Desktop Download Manager & Browser Extension"
             year="2026"
-            tools="TypeScript • React • Tauri • Audio API"
+            tools="Next.js • TypeScript • Tauri • Rust • aria2"
           />
         </div>
 
-        {/* Project 5: CardGozar (Full Width Video Showcase) */}
-        <div className="col-span-1 md:col-span-12 pt-0 md:pt-16">
+        {/* Project 5: CardGozar (Dual Column Right - Video Showcase) */}
+        <div className="col-span-1 pt-0 md:col-span-7 md:pt-32">
           <Projects
             link="https://cardgozar.ir"
             img={cardgozar}
